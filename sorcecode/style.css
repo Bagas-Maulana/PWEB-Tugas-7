@@ -1,0 +1,151 @@
+/* ==========================================================
+   Kustomisasi Bootstrap 5 (tema biru)
+   Bootstrap dimuat lebih dulu, file ini menimpa variabelnya.
+   ========================================================== */
+:root {
+  --bs-body-font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --bs-body-bg: #f3f5fb;
+  --bs-body-color: #16213e;
+  --bs-secondary-color: #5f6b8a;
+  --bs-border-radius: .75rem;
+  --bs-border-radius-lg: 1rem;
+  --bs-heading-color: inherit;
+
+  --bs-primary: #3358ff;
+  --bs-primary-rgb: 51, 88, 255;
+  --bs-link-color: #2243e6;
+  --bs-link-hover-color: #1b2f9e;
+  --bs-link-color-rgb: 34, 67, 230;
+  --bs-link-hover-color-rgb: 27, 47, 158;
+
+  --grad-hero: linear-gradient(135deg, #1b2f9e 0%, #3358ff 55%, #5b8cff 100%);
+}
+
+body { -webkit-font-smoothing: antialiased; }
+
+/* Tombol utama */
+.btn-primary {
+  --bs-btn-bg: #3358ff;
+  --bs-btn-border-color: #3358ff;
+  --bs-btn-hover-bg: #2243e6;
+  --bs-btn-hover-border-color: #2243e6;
+  --bs-btn-active-bg: #1b36c4;
+  --bs-btn-active-border-color: #1b36c4;
+  --bs-btn-focus-shadow-rgb: 51, 88, 255;
+  --bs-btn-disabled-bg: #3358ff;
+  --bs-btn-disabled-border-color: #3358ff;
+  font-weight: 600;
+}
+.btn-outline-primary {
+  --bs-btn-color: #3358ff;
+  --bs-btn-border-color: #3358ff;
+  --bs-btn-hover-bg: #3358ff;
+  --bs-btn-hover-border-color: #3358ff;
+  --bs-btn-active-bg: #2243e6;
+  --bs-btn-active-border-color: #2243e6;
+  --bs-btn-focus-shadow-rgb: 51, 88, 255;
+  font-weight: 600;
+}
+.form-control:focus, .form-check-input:focus {
+  border-color: #3358ff;
+  box-shadow: 0 0 0 .25rem rgba(51, 88, 255, .18);
+}
+.form-check-input:checked { background-color: #3358ff; border-color: #3358ff; }
+
+/* Logo */
+.brand-mark {
+  width: 36px;
+  height: 36px;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 11px;
+  background: linear-gradient(135deg, #3f63ff, #2a4cf0);
+  color: #fff;
+  font-size: 1rem;
+}
+.brand-mark--light { background: rgba(255, 255, 255, .18); }
+
+/* ===== Halaman konten ===== */
+.navbar .nav-link { font-weight: 600; }
+.navbar .nav-link.active { color: #3358ff; }
+
+.page-banner {
+  position: relative;
+  overflow: hidden;
+  background: var(--grad-hero);
+}
+.page-banner::after {
+  content: "";
+  position: absolute;
+  right: -120px;
+  top: -140px;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, .3), transparent 65%);
+  pointer-events: none;
+}
+.page-banner .container { position: relative; z-index: 1; }
+
+.side-menu { border-radius: var(--bs-border-radius-lg); overflow: hidden; }
+.side-menu .list-group-item { padding: 1rem 1.25rem; border-color: #e3e8f4; }
+.side-menu .list-group-item.active { background: #3358ff; border-color: #3358ff; }
+@media (min-width: 992px) {
+  .side-menu { position: sticky; top: 96px; }
+}
+
+.card { border-radius: var(--bs-border-radius-lg); }
+.icon-tile {
+  width: 48px;
+  height: 48px;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #e8edff;
+  color: #3358ff;
+  font-size: 1.35rem;
+}
+
+/* ===== Halaman login / register ===== */
+.auth-side {
+  position: relative;
+  overflow: hidden;
+  background: var(--grad-hero);
+}
+.auth-side::before {
+  content: "";
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  right: -180px;
+  top: -160px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, .32), transparent 65%);
+}
+.auth-side::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, .2) 1.2px, transparent 1.4px);
+  background-size: 22px 22px;
+  -webkit-mask-image: linear-gradient(120deg, transparent 40%, #000 100%);
+  mask-image: linear-gradient(120deg, transparent 40%, #000 100%);
+}
+.auth-side__inner { position: relative; z-index: 1; }
+
+.auth-box { max-width: 440px; }
+.auth-tabs {
+  background: #e8edff;
+  padding: .3rem;
+  border-radius: 999px;
+}
+.auth-tabs .nav-link {
+  border-radius: 999px;
+  font-weight: 700;
+  color: #5f6b8a;
+}
+.auth-tabs .nav-link.active { background: #3358ff; color: #fff; }
+
+@media (prefers-reduced-motion: reduce) {
+  .fade { transition: none !important; }
+}
